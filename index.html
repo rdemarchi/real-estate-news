@@ -98,6 +98,7 @@ footer .f p{margin-top:10px}footer .f p:first-child{margin-top:0}.fnav{display:g
 #nform button,#nform small,#nform p{grid-column:1/-1}
 form .tick{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:400;font-size:16px;cursor:pointer}
 form .tick input{width:20px;height:20px;flex:none;margin:0;accent-color:#303030}
+.cap:not(:empty){min-height:78px}#nform .cap{grid-column:1/-1}
 .said{font-weight:700}.said:empty{display:none}
 </style>
 <section id="subscribe"><div class="in"><div><h2>Get the newsletter</h2><p>An occasional email from Ricky on the DC and Maryland market. Unsubscribe at any time.</p></div>
@@ -107,6 +108,7 @@ form .tick input{width:20px;height:20px;flex:none;margin:0;accent-color:#303030}
 <label for="n-name">Name<input id="n-name" name="name" autocomplete="name" maxlength="100" required></label>
 <label for="n-email">Email<input id="n-email" name="email" type="email" autocomplete="email" maxlength="150" required></label>
 <small>Your details are used only to send you the newsletter. Signups are delivered through Web3Forms.</small>
+<div class="cap"></div>
 <button>Subscribe</button><p class="said" role="status"></p>
 </form></div></section>
 <section id="about"><div class="in"><img class="me" src="ricky.jpg" width="516" height="516" alt="Ricky de Marchi"><div><h2>Ricky de Marchi</h2><p style="margin-top:12px">Real Estate Advisor. Ricky helps clients buy, sell, rent and invest across Washington, DC and Maryland, in English and Italian.</p></div>
@@ -133,6 +135,7 @@ form small{font-size:14px;color:var(--soft)}
 <label for="c-msg">Message<textarea id="c-msg" name="message" maxlength="3000" required></textarea></label>
 <label class="tick" for="c-news"><input id="c-news" name="newsletter" type="checkbox" value="Yes">Send me the newsletter</label>
 <small>Your details are used only to reply to you and, if you tick the box, to send you the newsletter. Messages are delivered through Web3Forms.</small>
+<div class="cap"></div>
 <button id="c-send">Send message</button><p class="said" role="status"></p>
 </form></section>
 <footer><div class="in"><div class="f"><a class="brand" href="#top"><img src="logo.png?2" width="1200" height="128" alt="Engel &amp; Völkers"></a>
@@ -153,10 +156,18 @@ $('list').innerHTML=all.slice(0,shown).map((n,i)=>`<article${!area&&!i?' class="
 $('more').hidden=all.length<=shown};
 btns.forEach(b=>b.onclick=()=>{btns.forEach(x=>x.setAttribute('aria-pressed',x===b));area=b.dataset.a;shown=24;draw()});
 $('more').onclick=()=>{shown+=24;draw()};
-const send=(id,ok)=>$(id).onsubmit=async ev=>{ev.preventDefault();const f=ev.target,b=f.querySelector('button'),m=f.querySelector('.said');b.disabled=true;m.textContent='Sending…';
+const caps={};let capLoading;
+const loadCap=()=>{if(capLoading)return;capLoading=1;
+window.capReady=()=>['nform','cform'].forEach(i=>caps[i]=hcaptcha.render($(i).querySelector('.cap'),{sitekey:'50b2fe65-b00b-4b9e-ad62-3ba471098be2'}));
+const t=document.createElement('script');t.src='https://js.hcaptcha.com/1/api.js?render=explicit&onload=capReady&recaptchacompat=off';t.async=true;t.onerror=()=>capLoading=0;document.head.append(t)};
+['nform','cform'].forEach(i=>['focusin','pointerdown'].forEach(e=>$(i).addEventListener(e,loadCap)));
+const send=(id,ok)=>$(id).onsubmit=async ev=>{ev.preventDefault();const f=ev.target,b=f.querySelector('button'),m=f.querySelector('.said');
+if(!(id in caps)){loadCap();m.textContent='The security check is still loading. Please try again in a moment, or call +1 (571) 888-5430.';return}
+if(!hcaptcha.getResponse(caps[id])){m.textContent='Please complete the “I am human” check first.';return}
+b.disabled=true;m.textContent='Sending…';
 try{const x=await fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)}),j=await x.json();if(!x.ok||!j.success)throw 0;f.reset();m.textContent=ok}
 catch{m.textContent='Sorry, that did not go through. Please try again or call +1 (571) 888-5430.'}
-b.disabled=false};
+hcaptcha.reset(caps[id]);b.disabled=false};
 send('cform','Thank you. Your message was sent.');send('nform','Thank you for subscribing.');
 fetch('news.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{data=d;
 $('upd').textContent='Updated '+day(d.updated,{month:'long',day:'numeric',year:'numeric'});
