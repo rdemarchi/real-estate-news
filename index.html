@@ -23,14 +23,14 @@ nav .brand{margin-right:auto}
 nav a:not(.brand),.fnav a{display:inline-flex;align-items:center;min-height:44px;font-size:15px;text-transform:uppercase;text-decoration:none}
 nav a:not(.brand):hover,.fnav a:hover,nav a[aria-current]{box-shadow:inset 0 -2px var(--red)}
 html{scroll-padding-top:96px}
-@media(max-width:700px){.bar{position:static}nav{padding-block:12px 4px}nav .brand{width:100%;padding-block:12px 24px}nav a[href="#top"]:not(.brand){display:none}nav{gap:0 24px}html{scroll-padding-top:12px}}
+@media(max-width:700px){nav a[href="#numbers"]{display:none}.bar{position:static}nav{padding-block:12px 4px}nav .brand{width:100%;padding-block:12px 24px}nav a[href="#top"]:not(.brand){display:none}nav{gap:0 24px}html{scroll-padding-top:12px}}
 .hero{padding-block:clamp(20px,4vw,52px) 12px}
 .hero{text-align:center}.hero h1,.hero p{margin-inline:auto}
 .hero h1{font-size:clamp(34px,5.4vw,52px);max-width:24ch}
 .hero p{margin-top:14px;max-width:62ch;font-size:17px}
 .row{display:block;margin-bottom:-1px;width:100%;height:clamp(210px,31.4vw,560px)}
 </style>
-<div class="bar" id="top"><nav class="in"><a class="brand" href="#top"><img src="logo.png?2" width="1200" height="128" alt="Engel &amp; Völkers"></a><a href="#top" aria-current="page">Home</a><a href="#news">News</a><a href="#numbers">Numbers</a><a href="#about">About</a><a href="#contact">Contact us</a></nav></div>
+<div class="bar" id="top"><nav class="in"><a class="brand" href="#top"><img src="logo.png?2" width="1200" height="128" alt="Engel &amp; Völkers"></a><a href="#top" aria-current="page">Home</a><a href="#news">News</a><a href="#listings">Listings</a><a href="#numbers">Numbers</a><a href="#about">About</a><a href="#contact">Contact us</a></nav></div>
 <header>
 <div class="in hero"><h1>Real estate news for DC and Maryland</h1><p>The housing stories that matter to local buyers, sellers and owners, in a few sentences each, with a link to the original reporting.</p><p><b>Ricky de Marchi</b>, Real Estate Advisor at Engel &amp; Völkers Washington DC</p></div>
 <svg class="row" viewBox="0 -36 1200 376" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A street of painted Washington rowhouses">
@@ -91,6 +91,16 @@ footer .f p{margin-top:10px}footer .f p:first-child{margin-top:0}.fnav{display:g
 .fine{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 </style>
 <style>
+#listings{background:var(--sky)}
+#listings .in{padding-block:clamp(32px,4vw,52px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px 56px;align-items:center}
+#listings h2{font-size:clamp(24px,3vw,32px)}#listings h2+p{margin-top:8px;max-width:50ch}
+.go{display:flex;flex-wrap:wrap;gap:12px}
+.go a{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:4px;border:1px solid var(--ink);font-weight:700;text-decoration:none}
+.go a:first-child{background:#303030;color:#fff}
+</style>
+<section id="listings"><div class="in"><div><h2>Homes for sale and rent</h2><p>See what Engel &amp; Völkers Washington DC has on the market now, on the brokerage’s own site. To visit one, <a href="#contact">send Ricky a message</a>.</p></div>
+<div class="go"><a href="https://evrealestate.com/en/shops/washingtondc/properties/our-listings">See current listings</a><a href="https://evrealestate.com/en/shops/washingtondc/properties?listingTypes=For+Sale">Search all homes</a></div></div></section>
+<style>
 #subscribe{background:var(--bg);border-block:1px solid var(--line)}
 #subscribe .in{padding-block:clamp(32px,4vw,52px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px 56px;align-items:center}
 #subscribe h2{font-size:clamp(24px,3vw,32px)}#subscribe h2+p{margin-top:8px;max-width:46ch}
@@ -142,7 +152,7 @@ form small{font-size:14px;color:var(--soft)}
 <div><p>Ricky de Marchi | License ID: DC SP40001945, MD 5015484</p>
 <p><a href="tel:+15718885430">+1 (571) 888-5430</a> | <a href="#contact">Send a message</a></p>
 <p>Engel &amp; Völkers Washington DC<br>2216 14th Street NW, Washington, DC 20009<br>Office <a href="tel:+12025255236">+1 (202) 525-5236</a></p></div>
-<div class="fnav"><a href="#news">News</a><a href="#numbers">Numbers</a><a href="#about">About</a><a href="#top">Home</a></div></div>
+<div class="fnav"><a href="#news">News</a><a href="#listings">Listings</a><a href="#numbers">Numbers</a><a href="#about">About</a><a href="#top">Home</a></div></div>
 <p class="fine">Summaries are written for this site; each story links to its original publisher. General information, not financial or legal advice. Equal Housing Opportunity. Each brokerage is independently owned and operated. This site counts visits with Cloudflare Web Analytics, which does not use cookies.</p></div></footer>
 <script>{
 const $=i=>document.getElementById(i),btns=document.querySelectorAll('.fl button');
