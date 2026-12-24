@@ -1,0 +1,122 @@
+{
+ "updated": "2026-12-24",
+ "numbers": [
+  {
+   "value": "7.15%",
+   "label": "average 30-year mortgage rate, down 0.08 points in a week",
+   "url": "https://dc.urbanturf.com/articles/blog/mortgage_rates_fall_for_first_time_in_weeks/25282",
+   "source": "Freddie Mac via UrbanTurf, Dec 17"
+  },
+  {
+   "value": "$2,154",
+   "label": "median DC rent in November, up 1.1% in a year",
+   "url": "https://dc.urbanturf.com/articles/blog/dc-area_rents_cool_for_fall_but_2026_is_still_outpacing_last_year/25239",
+   "source": "Apartment List via UrbanTurf, Dec 2"
+  },
+  {
+   "value": "$617,778",
+   "label": "median Montgomery County sale price in October, down 0.4%",
+   "url": "https://www.thebanner.com/economy/growth-development/mntgomery-county-housing-U2MXCPCVTZE5JD4L5NREXTI4HY/",
+   "source": "GCAAR via The Banner, Nov 16"
+  }
+ ],
+ "stories": [
+  {
+   "area": "Region",
+   "date": "2026-12-03",
+   "title": "DC-area prices seen slipping 0.6% in 2027 as listings climb",
+   "summary": "Bright MLS expects the regional median to ease to $636,900 next year. Active listings are forecast to end 2027 almost 16% higher, giving buyers more to choose from, while sales rise about 1%.",
+   "source": "UrbanTurf",
+   "url": "https://dc.urbanturf.com/articles/blog/more_listings_softer_prices_a_few_predictions_for_the_dc-area_market_in_202/25240",
+   "lead": true
+  },
+  {
+   "area": "DC",
+   "date": "2026-12-21",
+   "title": "352-unit South Capitol Street project asks for another year",
+   "summary": "The developer of a large residential building planned a few blocks north of Nationals Park wants a one-year extension before starting.",
+   "source": "UrbanTurf",
+   "url": "https://dc.urbanturf.com/articles/blog/one-year_extension_requested_for_352-unit_development_on_south_capitol_stre/25288"
+  },
+  {
+   "area": "Region",
+   "date": "2026-12-21",
+   "title": "What price cut would cancel out higher rates?",
+   "summary": "Mortgage rates sit about a point above last year. A new report estimates the discount local buyers would need to negotiate to make up for it.",
+   "source": "UrbanTurf",
+   "url": "https://dc.urbanturf.com/articles/blog/how_big_a_discount_would_offset_higher_mortgage_rates_in_the_dc_area/25289"
+  },
+  {
+   "area": "Maryland",
+   "date": "2026-12-21",
+   "title": "Wheaton and Riverdale Park join Main Street Maryland",
+   "summary": "The state housing department added five communities to its downtown revitalization program, two of them in the Washington suburbs.",
+   "source": "NewsBreak",
+   "url": "https://www.newsbreak.com/news/5084888245194-maryland-department-of-housing-and-community-development-announces-five-maryland-communities-selected-for-main-street-maryland-program"
+  },
+  {
+   "area": "DC",
+   "date": "2026-12-18",
+   "title": "District sues over East Potomac Park plans",
+   "summary": "The city wants a court to stop a New Year’s Eve vote on proposals for the East Potomac golf course and the Tidal Basin.",
+   "source": "UrbanTurf",
+   "url": "https://dc.urbanturf.com/articles/blog/dc_sues_to_stop_new_years_eve_vote_on_east_potomac_golf_course_and_tidal_ba/25286"
+  },
+  {
+   "area": "Maryland",
+   "date": "2026-12-17",
+   "title": "255 apartments proposed near New Carrollton Metro",
+   "summary": "The Costello at 8181 would fill 3.21 acres on Professional Place. The plan was on the Prince George’s County Planning Board’s December 17 agenda.",
+   "source": "Patch",
+   "url": "https://patch.com/maryland/bowie/255-apartments-proposed-near-new-carrollton-metro-station"
+  },
+  {
+   "area": "DC",
+   "date": "2026-12-17",
+   "title": "DC’s population falls for the first time in five years",
+   "summary": "The latest count puts the city at 690,772 residents, ending four years of growth.",
+   "source": "UrbanTurf",
+   "url": "https://dc.urbanturf.com/articles/blog/690772_dcs_population_falls_for_the_first_time_in_five_years/25283"
+  },
+  {
+   "area": "DC",
+   "date": "2026-12-16",
+   "title": "Sprouts is coming to Capitol Hill",
+   "summary": "Mayor Bowser announced that the grocer will open at the Jenkins Row development.",
+   "source": "UrbanTurf",
+   "url": "https://dc.urbanturf.com/articles/blog/capitol_hill_is_getting_a_new_grocery_store/25278"
+  },
+  {
+   "area": "Region",
+   "date": "2026-12-08",
+   "title": "Job losses weigh on the region’s housing market",
+   "summary": "Government employment is down 33,400 jobs from a year ago, and home building softened in the third quarter, according to Zonda.",
+   "source": "Builder",
+   "url": "https://www.builderonline.com/data-analysis/washington-d-c-housing-market-faces-slower-demand-and-construction-activity/"
+  },
+  {
+   "area": "DC",
+   "date": "2026-12-02",
+   "title": "DC rents dip for the season but are up on the year",
+   "summary": "Rents slipped 0.7% in November. They still gained 3.8% over the first eleven months of 2026, after falling in 2025.",
+   "source": "UrbanTurf",
+   "url": "https://dc.urbanturf.com/articles/blog/dc-area_rents_cool_for_fall_but_2026_is_still_outpacing_last_year/25239"
+  },
+  {
+   "area": "DC",
+   "date": "2026-12-01",
+   "title": "Federal plan would remake 200 acres of Southwest",
+   "summary": "The first steps are moving the Energy Department out of the Forrestal Building and offering a historic federal building to private developers.",
+   "source": "UrbanTurf",
+   "url": "https://dc.urbanturf.com/articles/blog/gsa_kicks_off_plan_to_remake_200_acres_of_southwest_dc/25233"
+  },
+  {
+   "area": "Maryland",
+   "date": "2026-11-16",
+   "title": "Montgomery County has 27% more homes for sale",
+   "summary": "October listings reached 2,407, up from 1,892 a year earlier. The median home took 19 days to sell, compared with 13.",
+   "source": "The Banner",
+   "url": "https://www.thebanner.com/economy/growth-development/mntgomery-county-housing-U2MXCPCVTZE5JD4L5NREXTI4HY/"
+  }
+ ]
+}
