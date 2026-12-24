@@ -90,6 +90,25 @@ footer .f{display:grid;grid-template-columns:240px minmax(0,1fr) auto;gap:72px;a
 footer .f p{margin-top:10px}footer .f p:first-child{margin-top:0}.fnav{display:grid;grid-template-columns:repeat(2,auto);gap:0 44px;align-content:start}
 .fine{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 </style>
+<style>
+#subscribe{background:var(--bg);border-block:1px solid var(--line)}
+#subscribe .in{padding-block:clamp(32px,4vw,52px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px 56px;align-items:center}
+#subscribe h2{font-size:clamp(24px,3vw,32px)}#subscribe h2+p{margin-top:8px;max-width:46ch}
+#nform{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+#nform button,#nform small,#nform p{grid-column:1/-1}
+form .tick{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:400;font-size:16px;cursor:pointer}
+form .tick input{width:20px;height:20px;flex:none;margin:0;accent-color:#303030}
+.said{font-weight:700}.said:empty{display:none}
+</style>
+<section id="subscribe"><div class="in"><div><h2>Get the newsletter</h2><p>An occasional email from Ricky on the DC and Maryland market. Unsubscribe at any time.</p></div>
+<form id="nform" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="aa83a90f-983f-4a9b-8828-923008e0bdf4"><input type="hidden" name="subject" value="Newsletter signup from demarchitrevisan.com"><input type="hidden" name="from_name" value="demarchitrevisan.com"><input type="hidden" name="newsletter" value="Yes">
+<input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label for="n-name">Name<input id="n-name" name="name" autocomplete="name" maxlength="100" required></label>
+<label for="n-email">Email<input id="n-email" name="email" type="email" autocomplete="email" maxlength="150" required></label>
+<small>Your details are used only to send you the newsletter. Signups are delivered through Web3Forms.</small>
+<button>Subscribe</button><p class="said" role="status"></p>
+</form></div></section>
 <section id="about"><div class="in"><img class="me" src="ricky.jpg" width="516" height="516" alt="Ricky de Marchi"><div><h2>Ricky de Marchi</h2><p style="margin-top:12px">Real Estate Advisor. Ricky helps clients buy, sell, rent and invest across Washington, DC and Maryland, in English and Italian.</p></div>
 <address><p><b>Phone</b><br><a href="tel:+15718885430">+1 (571) 888-5430</a></p><br><p><a href="#contact"><b>Send a message</b></a></p></address></div></section>
 <style>
@@ -103,7 +122,6 @@ form button{font:inherit;font-weight:700;min-height:48px;padding:0 28px;border:0
 form button:disabled{opacity:.6;cursor:default}
 form small{font-size:14px;color:var(--soft)}
 .trap{position:absolute;left:-9999px}
-#sent{font-weight:700}#sent:empty{display:none}
 </style>
 <section id="contact" class="in"><div><h2>Contact Ricky</h2><p>Buying, selling, renting or just have a question about the market? Send a message and Ricky will get back to you.</p></div>
 <form id="cform" action="https://api.web3forms.com/submit" method="POST">
@@ -113,8 +131,9 @@ form small{font-size:14px;color:var(--soft)}
 <label for="c-email">Email<input id="c-email" name="email" type="email" autocomplete="email" maxlength="150" required></label>
 <label for="c-phone">Phone (optional)<input id="c-phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></label>
 <label for="c-msg">Message<textarea id="c-msg" name="message" maxlength="3000" required></textarea></label>
-<small>Your details are used only to reply to you. Messages are delivered through Web3Forms.</small>
-<button id="c-send">Send message</button><p id="sent" role="status"></p>
+<label class="tick" for="c-news"><input id="c-news" name="newsletter" type="checkbox" value="Yes">Send me the newsletter</label>
+<small>Your details are used only to reply to you and, if you tick the box, to send you the newsletter. Messages are delivered through Web3Forms.</small>
+<button id="c-send">Send message</button><p class="said" role="status"></p>
 </form></section>
 <footer><div class="in"><div class="f"><a class="brand" href="#top"><img src="logo.png?2" width="1200" height="128" alt="Engel &amp; Völkers"></a>
 <div><p>Ricky de Marchi | License ID: DC SP40001945, MD 5015484</p>
@@ -134,10 +153,11 @@ $('list').innerHTML=all.slice(0,shown).map((n,i)=>`<article${!area&&!i?' class="
 $('more').hidden=all.length<=shown};
 btns.forEach(b=>b.onclick=()=>{btns.forEach(x=>x.setAttribute('aria-pressed',x===b));area=b.dataset.a;shown=24;draw()});
 $('more').onclick=()=>{shown+=24;draw()};
-$('cform').onsubmit=async ev=>{ev.preventDefault();const f=ev.target,b=$('c-send'),m=$('sent');b.disabled=true;m.textContent='Sending…';
-try{const x=await fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)}),j=await x.json();if(!x.ok||!j.success)throw 0;f.reset();m.textContent='Thank you. Your message was sent.'}
+const send=(id,ok)=>$(id).onsubmit=async ev=>{ev.preventDefault();const f=ev.target,b=f.querySelector('button'),m=f.querySelector('.said');b.disabled=true;m.textContent='Sending…';
+try{const x=await fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)}),j=await x.json();if(!x.ok||!j.success)throw 0;f.reset();m.textContent=ok}
 catch{m.textContent='Sorry, that did not go through. Please try again or call +1 (571) 888-5430.'}
 b.disabled=false};
+send('cform','Thank you. Your message was sent.');send('nform','Thank you for subscribing.');
 fetch('news.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{data=d;
 $('upd').textContent='Updated '+day(d.updated,{month:'long',day:'numeric',year:'numeric'});
 $('figs').innerHTML=d.numbers.map(n=>`<div><strong>${e(n.value)}</strong><span>${e(n.label)}</span><a href="${link(n.url)}">${e(n.source)}</a></div>`).join('');draw()})
