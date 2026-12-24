@@ -140,7 +140,7 @@ form small{font-size:14px;color:var(--soft)}
 <p><a href="tel:+15718885430">+1 (571) 888-5430</a> | <a href="#contact">Send a message</a></p>
 <p>Engel &amp; Völkers Washington DC<br>2216 14th Street NW, Washington, DC 20009<br>Office <a href="tel:+12025255236">+1 (202) 525-5236</a></p></div>
 <div class="fnav"><a href="#news">News</a><a href="#numbers">Numbers</a><a href="#about">About</a><a href="#top">Home</a></div></div>
-<p class="fine">Summaries are written for this site; each story links to its original publisher. General information, not financial or legal advice. Equal Housing Opportunity. Each brokerage is independently owned and operated.</p></div></footer>
+<p class="fine">Summaries are written for this site; each story links to its original publisher. General information, not financial or legal advice. Equal Housing Opportunity. Each brokerage is independently owned and operated. This site counts visits with Cloudflare Web Analytics, which does not use cookies.</p></div></footer>
 <script>{
 const $=i=>document.getElementById(i),btns=document.querySelectorAll('.fl button');
 const e=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -163,4 +163,5 @@ $('upd').textContent='Updated '+day(d.updated,{month:'long',day:'numeric',year:'
 $('figs').innerHTML=d.numbers.map(n=>`<div><strong>${e(n.value)}</strong><span>${e(n.label)}</span><a href="${link(n.url)}">${e(n.source)}</a></div>`).join('');draw()})
 .catch(()=>{$('list').innerHTML='<p>The stories could not be loaded. Please refresh the page.</p>'});
 }</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "24e6fa38d0f3441197feacbe22200fbe"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
