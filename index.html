@@ -4,50 +4,49 @@
 <meta name="description" content="Short summaries of housing and real estate news in Washington, DC and Maryland, from Ricky de Marchi, Real Estate Advisor at Engel &amp; Völkers Washington DC.">
 <link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#181a24);--ink:light-dark(#202437,#f3f1ec);--soft:light-dark(#5b5f6c,#b9bac4);--sky:light-dark(#fbf8f1,#232635);--plum:light-dark(#202437,#0f111a);--red:light-dark(#c12029,#ff8480);--win:light-dark(#fffaf0,#ffd98a);--serif:"Source Serif 4",Georgia,serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fff;--ink:#303030;--soft:#666;--sky:#f8f5f0;--plum:#303030;--red:#e60000;--line:#ccc;--win:#fff;--serif:"Engel Voelkers Headline",Georgia,serif}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Engel Voelkers Text",Arial,sans-serif;overflow-x:clip}
 .in{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
-h1,h2,h3,p{margin:0}h1,h2,h3,strong{font-family:var(--serif)}h1,h2{font-weight:600;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+h1,h2,h3,p{margin:0}h1,h2,h3,strong{font-family:var(--serif)}h1,h2{font-weight:700;line-height:1.25;letter-spacing:0;text-wrap:balance}
 h2{font-size:clamp(28px,4vw,40px)}a{color:inherit}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>
-header{background:var(--sky)}.bar{background:var(--bg);box-shadow:0 1px 5px rgb(0 0 0/.18);position:sticky;top:0;z-index:5}
+header{background:var(--sky)}.bar{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 .brand img{display:block;width:240px;height:auto}.bar,footer{color-scheme:light;background:#fff;color:var(--ink)}
 .brand{font-size:20px;font-weight:700;line-height:1.2;text-decoration:none}
 nav{display:flex;flex-wrap:wrap;gap:0 clamp(16px,3.4vw,44px);align-items:center;min-height:82px}
 nav .brand{margin-right:auto}
 nav a:not(.brand),.fnav a{display:inline-flex;align-items:center;min-height:44px;font-size:15px;text-transform:uppercase;text-decoration:none}
-nav a:hover,.fnav a:hover,nav a[aria-current]{color:var(--red)}
+nav a:not(.brand):hover,.fnav a:hover,nav a[aria-current]{box-shadow:inset 0 -2px var(--red)}
 html{scroll-padding-top:96px}
-@media(max-width:700px){.bar{position:static}nav{padding-block:12px 4px}nav .brand{width:100%}nav a[href="#top"]:not(.brand){display:none}nav{gap:0 24px}html{scroll-padding-top:12px}}
+@media(max-width:700px){.bar{position:static}nav{padding-block:12px 4px}nav .brand{width:100%;padding-block:12px 24px}nav a[href="#top"]:not(.brand){display:none}nav{gap:0 24px}html{scroll-padding-top:12px}}
 .hero{padding-block:clamp(20px,4vw,52px) 12px}
-.hero h1{font-size:clamp(34px,5.4vw,52px);max-width:17ch}
-.hero p{margin-top:14px;max-width:56ch;font-size:17px}
+.hero{text-align:center}.hero h1,.hero p{margin-inline:auto}
+.hero h1{font-size:clamp(34px,5.4vw,52px);max-width:24ch}
+.hero p{margin-top:14px;max-width:62ch;font-size:17px}
 .row{display:block;margin-bottom:-1px;width:100%;height:clamp(210px,31.4vw,560px)}
 </style>
-<div class="bar" id="top"><nav class="in"><a class="brand" href="#top"><img src="logo.png" width="376" height="44" alt="Engel &amp; Völkers"></a><a href="#top" aria-current="page">Home</a><a href="#news">News</a><a href="#numbers">Numbers</a><a href="#about">About</a><a href="#contact">Contact us</a></nav></div>
+<div class="bar" id="top"><nav class="in"><a class="brand" href="#top"><img src="logo.png" width="960" height="109" alt="Engel &amp; Völkers"></a><a href="#top" aria-current="page">Home</a><a href="#news">News</a><a href="#numbers">Numbers</a><a href="#about">About</a><a href="#contact">Contact us</a></nav></div>
 <header>
 <div class="in hero"><h1>Real estate news for DC and Maryland</h1><p>The housing stories that matter to local buyers, sellers and owners, in a few sentences each, with a link to the original reporting.</p><p><b>Ricky de Marchi</b>, Real Estate Advisor at Engel &amp; Völkers Washington DC</p></div>
 <svg class="row" viewBox="0 -36 1200 376" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A street of painted Washington rowhouses">
 <defs>
-<g id="w"><path d="M0 44V8Q13 -6 26 8V44Z" fill="var(--win)"/><path d="M13 0V44M0 22H26" stroke="#202437" stroke-opacity=".55" stroke-width="2"/><path d="M-4 44H30V49H-4Z" fill="#fff" fill-opacity=".75"/></g>
-<g id="d"><path d="M0 62V10Q15 -6 30 10V62Z" fill="#202437"/><path d="M4 12Q15 0 26 12Z" fill="var(--win)"/><circle cx="24" cy="38" r="2" fill="#ffd66b"/><path d="M-6 62H36V70H-6ZM-12 70H42V80H-12Z" fill="#d8d2c6"/></g>
-<g id="t"><path d="M0 60H150V320H0Z" fill="currentColor"/><path d="M96 60H150V320H96Z" fill="#202437" fill-opacity=".1"/><path d="M-3 52H153V64H-3Z" fill="#fff" fill-opacity=".6"/>
-<path d="M10 74H84V320H10Z" fill="currentColor"/><path d="M62 74H84V320H62Z" fill="#202437" fill-opacity=".2"/><path d="M10 74H18V320H10Z" fill="#fff" fill-opacity=".22"/>
-<path d="M4 76L47 -8L90 76Z" fill="#4b5162"/><path d="M47 -8L90 76H60Z" fill="#202437" fill-opacity=".35"/><path d="M47 -8V-24" stroke="#4b5162" stroke-width="3"/>
+<g id="w"><path d="M0 44V8Q13 -6 26 8V44Z" fill="var(--win)"/><path d="M13 0V44M0 22H26" stroke="#303030" stroke-opacity=".55" stroke-width="2"/><path d="M-4 44H30V49H-4Z" fill="#fff" fill-opacity=".75"/></g>
+<g id="d"><path d="M0 62V10Q15 -6 30 10V62Z" fill="#303030"/><path d="M4 12Q15 0 26 12Z" fill="var(--win)"/><circle cx="24" cy="38" r="2" fill="#e1d7cd"/><path d="M-6 62H36V70H-6ZM-12 70H42V80H-12Z" fill="#d8d2c6"/></g>
+<g id="t"><path d="M0 60H150V320H0Z" fill="currentColor"/><path d="M96 60H150V320H96Z" fill="#303030" fill-opacity=".1"/><path d="M-3 52H153V64H-3Z" fill="#fff" fill-opacity=".6"/>
+<path d="M10 74H84V320H10Z" fill="currentColor"/><path d="M62 74H84V320H62Z" fill="#303030" fill-opacity=".2"/><path d="M10 74H18V320H10Z" fill="#fff" fill-opacity=".22"/>
+<path d="M4 76L47 -8L90 76Z" fill="#4d4d4d"/><path d="M47 -8L90 76H60Z" fill="#303030" fill-opacity=".35"/><path d="M47 -8V-24" stroke="#4d4d4d" stroke-width="3"/>
 <use href="#w" x="33" y="96"/><use href="#w" x="33" y="172"/><use href="#w" x="33" y="248"/><use href="#w" x="108" y="96"/><use href="#w" x="108" y="172"/><use href="#d" x="106" y="240"/></g>
-<g id="f"><path d="M0 84H140V320H0Z" fill="currentColor"/><path d="M118 84H140V320H118Z" fill="#202437" fill-opacity=".14"/><path d="M-4 66H144V80H-4Z" fill="#fff" fill-opacity=".8"/><path d="M4 80H136V90H4Z" fill="#202437" fill-opacity=".25"/>
+<g id="f"><path d="M0 84H140V320H0Z" fill="currentColor"/><path d="M118 84H140V320H118Z" fill="#303030" fill-opacity=".14"/><path d="M-4 66H144V80H-4Z" fill="#fff" fill-opacity=".8"/><path d="M4 80H136V90H4Z" fill="#303030" fill-opacity=".25"/>
 <use href="#w" x="16" y="108"/><use href="#w" x="57" y="108"/><use href="#w" x="98" y="108"/><use href="#w" x="16" y="180"/><use href="#w" x="57" y="180"/><use href="#w" x="98" y="180"/><use href="#w" x="57" y="252"/><use href="#w" x="98" y="252"/><use href="#d" x="14" y="240"/></g>
 </defs>
 <circle cx="930" cy="70" r="46" fill="#fff" fill-opacity=".55"/>
-<path d="M0 190Q160 130 330 175T700 150T1200 180V340H0Z" fill="#b9ad97" fill-opacity=".35"/>
-<g><use href="#t" x="-10" color="#a63d33"/><use href="#f" x="140" color="#e2d5bb"/><use href="#t" x="280" color="#7e2d2a"/><use href="#f" x="430" color="#c9b28a"/><use href="#t" x="570" color="#c12029"/><use href="#f" x="720" color="#8b8f99"/><use href="#t" x="860" color="#a63d33"/><use href="#f" x="1010" color="#e2d5bb"/><use href="#t" x="1150" color="#7e2d2a"/></g>
+<path d="M0 190Q160 130 330 175T700 150T1200 180V340H0Z" fill="#cccccc" fill-opacity=".35"/>
+<g><use href="#t" x="-10" color="#910f05"/><use href="#f" x="140" color="#e1d7cd"/><use href="#t" x="280" color="#666666"/><use href="#f" x="430" color="#cccccc"/><use href="#t" x="570" color="#910f05"/><use href="#f" x="720" color="#b3b3b3"/><use href="#t" x="860" color="#666666"/><use href="#f" x="1010" color="#e1d7cd"/><use href="#t" x="1150" color="#910f05"/></g>
 <path d="M0 320H1200V340H0Z" fill="var(--plum)"/>
 </svg>
 </header>
@@ -55,7 +54,7 @@ html{scroll-padding-top:96px}
 .nums{position:relative;background:var(--plum);color:#fff}
 .nums .in{padding-block:36px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
 .nums strong{display:block;font-size:clamp(34px,4.4vw,48px);line-height:1.1;font-weight:600}
-.nums span{display:block;max-width:26ch}.nums a{font-size:14px;color:#ffb9b3}
+.nums span{display:block;max-width:26ch}.nums a{font-size:14px;color:#fff}
 </style>
 <section class="nums" id="numbers" aria-label="Market numbers"><div class="in" id="figs"></div></section>
 <style>
@@ -64,12 +63,12 @@ html{scroll-padding-top:96px}
 .top p{color:var(--soft);margin-top:6px}
 .fl{display:flex;flex-wrap:wrap;gap:8px}
 .fl button{font:inherit;font-weight:700;min-height:44px;padding:0 18px;border-radius:4px;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
-.fl button[aria-pressed=true]{background:#c12029;border-color:#c12029;color:#fff}
+.fl button[aria-pressed=true]{background:#e60000;border-color:#e60000;color:#fff}
 #more{font:inherit;font-weight:700;min-height:44px;padding:0 22px;border-radius:4px;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
 #list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));column-gap:36px}
 article{border-top:1px solid var(--ink);padding:16px 0 30px;display:flex;flex-direction:column}
 article h3{font-size:22px;line-height:1.2;font-weight:600;margin:6px 0 8px;text-wrap:balance}
-article small{font-size:14px;color:var(--soft)}article small b{color:var(--red)}
+article small{font-size:14px;color:var(--soft)}article small b{color:var(--ink)}
 article a{margin-top:10px;font-weight:700;text-underline-offset:4px}
 article.lead{grid-column:1/-1;background:var(--sky);border:0;padding:clamp(20px,3.4vw,40px);margin-bottom:32px}
 .lead h3{font-size:clamp(26px,3.6vw,38px);line-height:1.1;font-weight:600;max-width:24ch}.lead p{max-width:62ch;font-size:17px}.lead small,.lead small b{color:var(--ink)}
@@ -87,9 +86,9 @@ article.lead{grid-column:1/-1;background:var(--sky);border:0;padding:clamp(20px,
 #about .in{align-items:center}
 #about p{font-size:17px;max-width:56ch}#about address{font-style:normal}
 footer{padding-block:44px 36px;font-size:15px}
-footer .f{display:flex;flex-wrap:wrap;gap:28px 60px;justify-content:space-between}
-footer .f p{margin-top:10px}.fnav{display:grid;grid-template-columns:repeat(2,auto);gap:0 44px;align-content:start}
-.fine{margin-top:28px;padding-top:18px;border-top:1px solid light-dark(#dedbd3,#3a3e50);font-size:14px;color:var(--soft)}
+footer .f{display:grid;grid-template-columns:240px minmax(0,1fr) auto;gap:72px;align-items:start}@media(max-width:900px){footer .f{grid-template-columns:minmax(0,1fr)}}
+footer .f p{margin-top:10px}footer .f p:first-child{margin-top:0}.fnav{display:grid;grid-template-columns:repeat(2,auto);gap:0 44px;align-content:start}
+.fine{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
 </style>
 <section id="about"><div class="in"><img class="me" src="ricky.jpg" width="516" height="516" alt="Ricky de Marchi"><div><h2>Ricky de Marchi</h2><p style="margin-top:12px">Real Estate Advisor. Ricky helps clients buy, sell, rent and invest across Washington, DC and Maryland, in English and Italian.</p></div>
 <address><p><b>Phone</b><br><a href="tel:+15718885430">+1 (571) 888-5430</a></p><br><p><a href="#contact"><b>Send a message</b></a></p></address></div></section>
@@ -100,7 +99,7 @@ form{display:grid;gap:16px}
 form label{display:grid;gap:6px;font-weight:700;font-size:15px}
 form input,form textarea{font:inherit;font-weight:400;font-size:16px;width:100%;padding:11px 12px;border:1px solid var(--soft);border-radius:4px;background:var(--bg);color:var(--ink)}
 form textarea{min-height:130px;resize:vertical}
-form button{font:inherit;font-weight:700;min-height:48px;padding:0 28px;border:0;border-radius:4px;background:#c12029;color:#fff;cursor:pointer;justify-self:start}
+form button{font:inherit;font-weight:700;min-height:48px;padding:0 28px;border:0;border-radius:4px;background:#e60000;color:#fff;cursor:pointer;justify-self:start}
 form button:disabled{opacity:.6;cursor:default}
 form small{font-size:14px;color:var(--soft)}
 .trap{position:absolute;left:-9999px}
@@ -117,8 +116,8 @@ form small{font-size:14px;color:var(--soft)}
 <small>Your details are used only to reply to you. Messages are delivered through Web3Forms.</small>
 <button id="c-send">Send message</button><p id="sent" role="status"></p>
 </form></section>
-<footer><div class="in"><div class="f"><div><a class="brand" href="#top"><img src="logo.png" width="376" height="44" alt="Engel &amp; Völkers"></a>
-<p>Ricky de Marchi | License ID: DC SP40001945, MD 5015484</p>
+<footer><div class="in"><div class="f"><a class="brand" href="#top"><img src="logo.png" width="960" height="109" alt="Engel &amp; Völkers"></a>
+<div><p>Ricky de Marchi | License ID: DC SP40001945, MD 5015484</p>
 <p><a href="tel:+15718885430">+1 (571) 888-5430</a> | <a href="#contact">Send a message</a></p>
 <p>Engel &amp; Völkers Washington DC<br>2216 14th Street NW, Washington, DC 20009<br>Office <a href="tel:+12025255236">+1 (202) 525-5236</a></p></div>
 <div class="fnav"><a href="#news">News</a><a href="#numbers">Numbers</a><a href="#about">About</a><a href="#top">Home</a></div></div>
