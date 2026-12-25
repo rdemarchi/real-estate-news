@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "numbers": [
   {
-   "value": "7.15%",
-   "label": "average 30-year mortgage rate, down 0.08 points in a week",
-   "url": "https://dc.urbanturf.com/articles/blog/mortgage_rates_fall_for_first_time_in_weeks/25282",
-   "source": "Freddie Mac via UrbanTurf, Dec 17"
+   "value": "7.21%",
+   "label": "average 30-year mortgage rate, up 0.06 points in a week",
+   "url": "https://www.freddiemac.com/pmms",
+   "source": "Freddie Mac, Dec 24"
   },
   {
    "value": "$2,154",
@@ -23,12 +23,36 @@
  "stories": [
   {
    "area": "Region",
+   "date": "2026-12-24",
+   "title": "30-year mortgage rate edges back up to 7.21%",
+   "summary": "Freddie Mac put the average 30-year fixed rate at 7.21% on Dec. 24, up from 7.15% a week earlier and 6.18% a year ago. The 15-year average rose to 6.59%. These are national averages.",
+   "source": "Freddie Mac via Yahoo Finance",
+   "url": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-average-7-21-170000445.html",
+   "lead": true
+  },
+  {
+   "area": "Maryland",
+   "date": "2026-12-23",
+   "title": "Montgomery County’s all-electric building rule won’t start Jan. 1",
+   "summary": "A county regulation requiring all-electric systems in certain new construction is still being processed, and officials say a lawsuit is holding it up. A federal appeals court heard arguments on Dec. 8. Exemptions include commercial kitchens, gas fireplaces and outdoor grills.",
+   "source": "Bethesda Today",
+   "url": "https://bethesdamagazine.com/2026/12/23/montgomery-county-gas-ban-jan-1-decarbonization"
+  },
+  {
+   "area": "DC",
+   "date": "2026-12-21",
+   "title": "Downtown DC’s Woodies Building set for foreclosure auction",
+   "summary": "The office and retail landmark above Metro Center is scheduled to be auctioned on Jan. 29. The lender’s notice covers a 2017 loan with about $230 million still owed. The property has roughly 500,000 square feet.",
+   "source": "Bisnow",
+   "url": "https://www.bisnow.com/news/washington-dc/office/jemals-iconic-woodies-building-heads-to-foreclosure-auction"
+  },
+  {
+   "area": "Region",
    "date": "2026-12-03",
    "title": "DC-area prices seen slipping 0.6% in 2027 as listings climb",
    "summary": "Bright MLS expects the regional median to ease to $636,900 next year. Active listings are forecast to end 2027 almost 16% higher, giving buyers more to choose from, while sales rise about 1%.",
    "source": "UrbanTurf",
-   "url": "https://dc.urbanturf.com/articles/blog/more_listings_softer_prices_a_few_predictions_for_the_dc-area_market_in_202/25240",
-   "lead": true
+   "url": "https://dc.urbanturf.com/articles/blog/more_listings_softer_prices_a_few_predictions_for_the_dc-area_market_in_202/25240"
   },
   {
    "area": "DC",
