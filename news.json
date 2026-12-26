@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "numbers": [
   {
    "value": "7.21%",
@@ -21,6 +21,14 @@
   }
  ],
  "stories": [
+  {
+   "area": "DC",
+   "date": "2026-12-23",
+   "title": "Sale of Red Cross headquarters near White House is disputed",
+   "summary": "The federal government signed a $25 million agreement to sell the full-block property to the Donald J. Trump Presidential Library Foundation, with closing expected within 90 days. The city’s tax assessment is $111.8 million, while a federal appraisal reportedly came in at $17.2 million. The Red Cross and congressional Democrats dispute the sale’s legality; the federal property agency says it followed the law.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash"
+  },
   {
    "area": "Region",
    "date": "2026-12-24",
